@@ -1,1 +1,1 @@
-# nss-evens
+# nss-events
